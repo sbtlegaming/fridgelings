@@ -1,8 +1,26 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fridgelings</title>
-<style>body{font:18px/1.6 -apple-system,system-ui,sans-serif;color:#2a2330;background:#fffdf4;max-width:40rem;margin:0 auto;padding:2.5rem 1.25rem}h1{line-height:1.2}h2{margin-top:2rem;font-size:1.25rem}a{color:#1f57c4}</style></head><body>
-<h1>Fridgelings</h1>
-<p>A game for iPhone and iPad where every creature is one you drew yourself. No ads, no accounts and no internet needed.</p>
-<p><a href="support.html">Help</a></p>
-<p><a href="privacy.html">Privacy policy</a></p>
+<meta name="description" content="A game for iPhone and iPad where every creature is one you drew yourself."><meta name="theme-color" content="#7a4a5c">
+<link rel="icon" href="art/icon.png"><link rel="apple-touch-icon" href="art/icon.png"><link rel="stylesheet" href="style.css"></head><body>
+<main class="fridge">
+<header class="door"><h1><img src="art/letters.png" width="1200" height="256" alt="Fridgelings" class="logo"></h1>
+<p class="lead">A game for iPhone and iPad where every creature is one you drew yourself.</p></header>
+<div class="door">
+<ul class="team" aria-label="Some of the creatures">
+<li class="note" style="--pin:var(--red);--tilt:-4deg"><span class="beast"><img src="art/plugsy.png" width="240" height="280" alt=""><span class="eye" style="left:29.8%;top:45.7%;width:20.2%"><i></i></span><span class="eye" style="left:60.0%;top:45.7%;width:20.2%"><i></i></span></span><h3>Plugsy</h3></li>
+<li class="note" style="--pin:var(--yellow);--tilt:3deg"><span class="beast"><img src="art/sockling.png" width="187" height="280" alt=""><span class="eye" style="left:23.5%;top:58.6%;width:21.4%"><i></i></span><span class="eye" style="left:48.2%;top:58.6%;width:21.4%"><i></i></span></span><h3>Sockling</h3></li>
+<li class="note" style="--pin:var(--green);--tilt:-2deg"><span class="beast"><img src="art/crumbo.png" width="235" height="280" alt=""><span class="eye" style="left:35.5%;top:48.3%;width:20.5%"><i></i></span><span class="eye" style="left:63.7%;top:48.3%;width:20.5%"><i></i></span></span><h3>Crumbo</h3></li>
+<li class="note" style="--pin:var(--blue);--tilt:3deg"><span class="beast"><img src="art/gravelpup.png" width="280" height="249" alt=""><span class="eye" style="left:23.3%;top:31.0%;width:13.8%"><i></i></span><span class="eye" style="left:41.1%;top:31.0%;width:13.8%"><i></i></span></span><h3>Gravelpup</h3></li>
+<li class="note" style="--pin:var(--purple);--tilt:-3deg"><span class="beast"><img src="art/dripkin.png" width="191" height="280" alt=""><span class="eye" style="left:35.5%;top:62.3%;width:24.9%"><i></i></span><span class="eye" style="left:65.0%;top:62.3%;width:24.9%"><i></i></span></span><h3>Dripkin</h3></li>
+<li class="note" style="--pin:var(--red);--tilt:4deg"><span class="beast"><img src="art/thistlebit.png" width="214" height="280" alt=""><span class="eye" style="left:37.9%;top:47.0%;width:18.2%"><i></i></span><span class="eye" style="left:61.3%;top:47.0%;width:18.2%"><i></i></span></span><h3>Thistlebit</h3></li>
+</ul>
+<div class="steps">
+<section class="note lined" style="--pin:var(--blue)"><h2>Draw it</h2><p>Use crayons on the screen, or take a photo of a drawing on real paper. Stick on googly eyes and it wakes up.</p></section>
+<section class="note lined" style="--pin:var(--yellow)"><h2>Battle with it</h2><p>Color picks its kind. Big creatures are tough, pointy ones are strong and small ones are quick. You can even draw your own moves.</p></section>
+<div class="who hero"><img src="art/hero.png" width="254" height="480" alt=""><section class="note" style="--pin:var(--green)"><h2>Turn the lights back on</h2><p>Wild creatures are hiding in the dark, from Our House to the Carnival and the School at night. Nobody gets hurt. Tired creatures just take a nap.</p></section></div>
+</div>
+<p class="lead">No ads, no accounts and no internet needed.</p>
+<nav class="magnets"><a class="magnet m-blue" href="support.html">Help</a><a class="magnet m-green" href="privacy.html">Privacy policy</a></nav>
+</div></main>
+<script src="eyes.js"></script>
 </body></html>
